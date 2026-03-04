@@ -1,0 +1,7 @@
+{
+  "name": "Helper ",
+  "description": "Your personal AI assistant for homework, projects, and study planning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
